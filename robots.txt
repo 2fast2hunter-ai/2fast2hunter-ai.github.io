@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://2fast2hunter-ai.github.io/sitemap.xml
+Sitemap: https://2fast2hunter-ai.github.io/chainfifo/sitemap.xml
+Sitemap: https://2fast2hunter-ai.github.io/chainyield/sitemap.xml
+Sitemap: https://2fast2hunter-ai.github.io/chaindca/sitemap.xml
